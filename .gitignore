@@ -1,0 +1,60 @@
+# =========================
+# VIRTUAL ENVIRONMENTS
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# PYTHON CACHE
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# STREAMLIT CACHE
+# =========================
+.streamlit/
+
+# =========================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# MODEL FILES (OPTIONAL)
+# =========================
+# ⚠️ ONLY ignore if models are large or you reload them elsewhere
+# If using Streamlit Cloud, you CAN keep .pkl files in repo
+*.h5
+*.joblib
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# ENV FILES (IMPORTANT)
+# =========================
+.env
+
+# =========================
+# IDE FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# LARGE DATA (OPTIONAL)
+# =========================
+# Uncomment if dataset is big
+# data/
